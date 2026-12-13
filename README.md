@@ -11,6 +11,10 @@ with Python, Django, React, Machine Learning and Computer Vision.
 </p>
 
 <p align="center">
+  <img src="./github-banner.png" width="100%" alt="Mohan Sai - Developer Banner"/>
+</p>
+
+<p align="center">
   <a href="https://chintakrindivenkatmohansai.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
